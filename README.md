@@ -1,5 +1,5 @@
 # ASP.NET Core Web API – 
-1. Location Search Example
+### 1. Location Search Example
 
 This repository contains a sample **ASP.NET Core Web API**
 
